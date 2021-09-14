@@ -4,7 +4,7 @@
  **3DSecure.js is a client side JavaScript library that is included on the merchants site to interact with directly for the card holders bank provider.** 
 
 # CDN/Library Loctions
-===
+
 
 The below URLs can be used to transact with 3DSecure against different environments. Each build of 3DSecure is directly tied to an environment. To change environments you need only change what URL you're using.
 
@@ -14,12 +14,9 @@ The below URLs can be used to transact with 3DSecure against different environme
 |Staging|https://sltesting.cdsglobal.co.uk/3dsecure/js/3DSecure.min.js|
 
 
-Supported Browsers
+## Supported Browsers
 
 >**_Please note that while 3Dsecure uses the below supported list, specific payment brands may have a different list of supported browsers. Please refer to specific payment brand documentation to determine if a particular browser is supported by a particular payment brand. Specific payment brand restrictions are put in place by the payment brand. CDS Global has no say in what browsers they choose to support._**
-
-
-
 
 
 |Desktop  |Mobile  |
@@ -27,18 +24,15 @@ Supported Browsers
 |IE 10+ Edge 13+,  Firefox 42+, Chrome 48+,  Safari 7.1+|Safari 7.1+, Android Browser 4.4+,  Chrome Mobile 48+|
 
 
+# Events
 
-
-
-Events
-======
 
 Due to the nature of Javscript running in single threaded mode, the CDSpaymentWidget utilises events that you can monitor for when certain actions on the payment widget are complete.
 
 Not all of the events need to be monitored, but it is advisable that you do so that you can capture errors that are bubbled up from the library.
 
-Mandatory Events
-----------------
+## Mandatory Events
+
 
 The following assumes that you have configured the widget already, see [Configuration](/3DS-Intro/Configuration) on how to configure the widget.
 
@@ -50,7 +44,7 @@ There are two events associated with the configure methods.
 ```
 CDSPaymentWidget.on("JWTConfigured", function (event) {
 ...............
- });
+});
 ```
 
 
@@ -89,7 +83,8 @@ This event fires when the configuration data is incorrect or you have supplied t
 #### Thrown Errors
 
 If mandatory fields are missed from the configuration method, a JavaScript error will be thrown which you can capture in your code and handle as necessary, the return errors will be one of the following.
-
+ 
+ 
 `CDSPaymentWidget - Publisher Code must be supplied in the configure function`
 
 `CDSPaymentWidget - A valid user name must be supplied in the configure function`
@@ -409,6 +404,8 @@ An Example response can be found below
 
 
 ##### Data Object - Type WebOrder
+
+See [WebOrder SDK](https://www.nuget.org/packages/CDSGlobal.Infinity.WebOrderLibrary/) and the documentation for the SDK [here](/3DS-Intro/SDK)
 
 The first object returned is `data`this is the order that you sent in, in the first place, if you have asked for the order to be loaded directly to advantage, this is just for information as it would have been loaded to advantage, if its not being loaded to advantage, you will need to act appon this data and post to to one of CDS Globals other mechanisms for loading orders.
 
