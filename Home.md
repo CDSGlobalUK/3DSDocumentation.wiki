@@ -56,9 +56,7 @@ The SDK help files can be found by following one of these two routes
     
 4.  Your visual studio should look like the below
 
-![8523a757-c116-4c21-a597-a936b1a003bd.png](/.attachments/8523a757-c116-4c21-a597-a936b1a003bd-1f589749-72ae-4430-a428-7158208f95f1.png)
-
-![](attachments/1589280791/1610743831.png)
+![Visual Studio](https://github.com/sambomonkee/3DSDocumentation/blob/master/assets/Items.png)
 
 **Option 1 & 2:**\- In the folder you will find a Help folder, enter it and double click on the Index.html file.
 
