@@ -111,7 +111,7 @@ Step 1: Include the Script
 
 3Dsecure.js is added to your site just like any other client side script - through a script tag. For performance reasons, it's generally a good practice to put script includes after all of your content, but before the closing HTML body tag. This will help prevent the page from blocking other resources like image downloading while downloading scripts. Just be sure that the 3Dsecure script include comes before the script tag containing the rest of the 3Dsecure steps.
 
-3D Secure URL's will change with each environment. Refer to the [3DSecure CDN links](https://cds-global.atlassian.net/wiki/spaces/UP/pages/1589608488/3DSecure.js) for a list of available endpoints.
+3D Secure URL's will change with each environment. Refer to the [3DSecure CDN links](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/3DSecure.js) for a list of available endpoints.
 
 **Script Include**
 
@@ -126,7 +126,7 @@ Looking for more configuration options?
 
 **Looking for more configuration options?**
 
-Refer to the [configurations section](https://cds-global.atlassian.net/wiki/spaces/UP/pages/1589215394/Configuration) for all available configuration options
+Refer to the [configurations section](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/Configuration) for all available configuration options
 
 **CDSPaymentWidget.configure**
 
