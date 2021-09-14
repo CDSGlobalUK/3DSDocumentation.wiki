@@ -30,12 +30,24 @@ CDSGlobal.WebOrderLibrary.WebOrders
 ## Included Classes
 ```csharp
 public class WebOrder
+```
+```csharp
 public class WebOrderItem
+```
+```csharp
 public class WebCustomer
+```
+```csharp
 public class WebOrderSKU
+```
+```csharp
 public class WebPayment
+```
+```csharp
 public class WebOrderResponse
 ```
+
+
 
 ## Included Enums
 
@@ -43,12 +55,6 @@ public class WebOrderResponse
 - public enum [OrderType](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/enums/OrderType)
 - public enum [PaymentMethods](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/enums/paymentmethods)
 - public enum ResponseMessage
-- public enum SearchType
+- public enum [WebProductType](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/enums/WebProductType)
 
 
-```csharp
-public enum WebProductType
-{
-    Subscription,
-    Product
-}
