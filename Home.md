@@ -175,7 +175,7 @@ CDSPaymentWidget.on("JWTConfigured", function (event) {
 Step 5: Monitor for Successfully Encrypted Payload
 --------------------------------------------------
 
-See [Encrypted Event](https://cds-global.atlassian.net/wiki/spaces/UP/pages/1589608488/3DSecure.js#PayloadEncrypted) for the events that you need to Monitor, but using the basic example below means that you know that the Config and the encrypt method has been called.
+See [Encrypted Event](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/3DSecure.js#PayloadEncrypted) for the events that you need to Monitor, but using the basic example below means that you know that the Config and the encrypt method has been called.
 
  CDSPaymentWidget.on("PayloadEncrypted", function (event) {
     var encryptedPayload =event.detail.data.data;
@@ -242,7 +242,7 @@ Step 8: Monitor For Completed Payment Process
 
 The widget will take over after step 6, and manage the payment process, you will need to monitor for the process finishing so that you can decide your next steps.
 
-The event to monitor is PaymentComplete, more in depth documentation can be found [here](https://cds-global.atlassian.net/wiki/spaces/UP/pages/1589608488/3DSecure.js#PaymentComplete), but for basic payment complete monitoring you should setup an event such as below.
+The event to monitor is PaymentComplete, more in depth documentation can be found [here](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/3DSecure.js#PaymentComplete), but for basic payment complete monitoring you should setup an event such as below.
 
   
 ```
