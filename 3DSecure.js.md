@@ -41,7 +41,7 @@ There are two events associated with the configure methods.
 ### JWTConfigured
 
  
-```
+```javascript
 CDSPaymentWidget.on("JWTConfigured", function (event) {
 ...............
 });
@@ -55,7 +55,7 @@ This event fires when all of the information that you have supplied in the confi
 The event will return the token that you should use to communicate with the other API methods, to grab the token you can enquire the event response such as
 
 
-```
+```javascript
 CDSPaymentWidget.on("JWTConfigured", function (event) {
     var tokenToUse = event.detail.data.token;
 });
@@ -69,7 +69,7 @@ This token can then be used for the Encrypt method and Load methods.
 ### JWTConfigureError
 
  
-```
+```javascript
 CDSPaymentWidget.on("JWTConfigureError", function (event) {
       alert('Something has gone wrong');
   });
@@ -98,7 +98,7 @@ If mandatory fields are missed from the configuration method, a JavaScript error
 The return errors will be in the variable of the event function, Integrate such as this example
 
   
-```
+```javascript
 CDSPaymentWidget.on("JWTConfigureError", function (event) {
       alert('Something has gone wrong' + event.detail.data.token);
   });
@@ -112,7 +112,7 @@ The PayloadEncrypted event will fire once the library has Encrypted the data suc
 You cannot use the widget without first making sure that the data in encrypted and that you are using a valid token
 
  
-```
+```javascript
 CDSPaymentWidget.on("PayloadEncrypted", function (event) {
     var encryptedPayload =event.detail.data.data;
     var token = event.detail.data.token;
@@ -143,7 +143,7 @@ Its is recommenced that you compare the token returned to the one that you recei
 The event to monitor is PaymentComplete, this event will return various pieces of information, the response is documented below.
 
   
-```
+```javascript
 CDSPaymentWidget.on("PaymentComplete", function (event) {
       var returneddata = event.detail;
   });
@@ -155,7 +155,7 @@ Response
 An Example response can be found below
 
 
-```
+```json
 {
   "decision": "ACCEPT",
   "publisherCode": "TABL",

@@ -56,7 +56,7 @@ The SDK help files can be found by following one of these two routes
     
 4.  Your visual studio should look like the below
 
-![Visual Studio](https://github.com/sambomonkee/3DSDocumentation/blob/master/assets/Items.png)
+![Visual Studio](https://github.com/CDSGlobalUK/3DSDocumentation/blob/master/assets/Items.png)
 
 **Option 1 & 2:**\- In the folder you will find a Help folder, enter it and double click on the Index.html file.
 
@@ -131,7 +131,7 @@ Refer to the [configurations section](https://github.com/CDSGlobalUK/3DSDocumen
 **CDSPaymentWidget.configure**
 
   
-```
+```javascript
 CDSPaymentWidget.configure({
       publisherCode: "TABL",
       secretKey: "{secretkeygoeshere}",
@@ -147,7 +147,7 @@ Step 3: Monitor for Successfully Configuration
 See [JWTConfigured Event](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/3DSecure.js#Events) for the events that you need to Monitor, but using the basic example below means that you know that the Config has been setup correctly and you now have a Token that can be used for further calls.
 
 
-```
+```javascript
 CDSPaymentWidget.on("JWTConfigured", function (event) {
     var tokenToUse = event.detail.data.token;
 });
@@ -164,7 +164,7 @@ Now you will need to Encrypt your order payload so that its not sent as clear te
 The best way to do this is by calling this method from the JWTConfirgured Event as such
 
  
-```
+```javascript
 CDSPaymentWidget.on("JWTConfigured", function (event) {
       //Encrypt the payload with the token that has come back from the event
       CDSPaymentWidget.encrypt(datatoLoad, event.detail.data.token)
@@ -176,11 +176,11 @@ Step 5: Monitor for Successfully Encrypted Payload
 --------------------------------------------------
 
 See [Encrypted Event](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/3DSecure.js#PayloadEncrypted) for the events that you need to Monitor, but using the basic example below means that you know that the Config and the encrypt method has been called.
-
+``javascript
  CDSPaymentWidget.on("PayloadEncrypted", function (event) {
     var encryptedPayload =event.detail.data.data;
     var token = event.detail.data.token;
-});
+});```
 
 Step 6: Validate the payload
 ----------------------------
@@ -190,7 +190,7 @@ Now that we have setup the widget and the payloads, we can now validate the payl
 to do this it is recommended that you do this from the PayloadEncryptedEvent, such as below
 
   
-```
+```javascript
 CDSPaymentWidget.on("PayloadEncrypted", function (event) {
          CDSPaymentWidget.validate(event.detail.data.data, event.detail.data.token);
   });
@@ -219,7 +219,7 @@ The API call to load the widget into the above element is called load, it takes 
 Its is recommended that you do this from the Payloadvalidated event such as:-
 
   
-```
+```javascript
 CDSPaymentWidget.on("PayloadValidated", function (event) {
      if (event.detail.data.errors !== null && event.detail.data.errors!=="\[\]") {
             $('#result').val(event.detail.data.errors);
@@ -245,7 +245,7 @@ The widget will take over after step 6, and manage the payment process, you will
 The event to monitor is PaymentComplete, more in depth documentation can be found [here](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/3DSecure.js#PaymentComplete), but for basic payment complete monitoring you should setup an event such as below.
 
   
-```
+```javascript
 CDSPaymentWidget.on("PayloadValidated", function (event) {
       var returneddata = event.detail;
   });
