@@ -1,12 +1,12 @@
-[[_TOC_]]
 
+# Summary
 
-3DSecure.js is a client side JavaScript library that is included on the merchants site to interact with Cardinal Cruise. 
+ **3DSecure.js is a client side JavaScript library that is included on the merchants site to interact with directly for the card holders bank provider.** 
 
-CDN
+# CDN/Library Loctions
 ===
 
-The below URLs can be used to transact with 3DSecure against different environments. Each build of songbird is directly tied to an environment. To change environments you need only change what URL you're using.
+The below URLs can be used to transact with 3DSecure against different environments. Each build of 3DSecure is directly tied to an environment. To change environments you need only change what URL you're using.
 
 |Environment|Url|
 |--- |--- |
