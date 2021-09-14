@@ -34,7 +34,7 @@ Not all of the events need to be monitored, but it is advisable that you do so t
 ## Mandatory Events
 
 
-The following assumes that you have configured the widget already, see [Configuration](/3DS-Intro/Configuration) on how to configure the widget.
+The following assumes that you have configured the widget already, see [Configuration](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/Configuration) on how to configure the widget.
 
 There are two events associated with the configure methods.
 
@@ -405,7 +405,7 @@ An Example response can be found below
 
 ##### Data Object - Type WebOrder
 
-See [WebOrder SDK](https://www.nuget.org/packages/CDSGlobal.Infinity.WebOrderLibrary/) and the documentation for the SDK [here](/3DS-Intro/SDK)
+See [WebOrder SDK](https://www.nuget.org/packages/CDSGlobal.Infinity.WebOrderLibrary/) and the documentation for the SDK [here](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/SDK)
 
 The first object returned is `data`this is the order that you sent in, in the first place, if you have asked for the order to be loaded directly to advantage, this is just for information as it would have been loaded to advantage, if its not being loaded to advantage, you will need to act appon this data and post to to one of CDS Globals other mechanisms for loading orders.
 
@@ -417,7 +417,7 @@ The is the final decision from the payment widget, anything other than “ACCEPT
 
 ##### Reason Code - Integer
 
-This is the detailed reason code that is returned, anything other that a “100” is an unfulfilled payment, the widget will handle most of the errors that can come back from the payment providers, but their may be cases where this goes wrong, so please react to the error code, the full list of the error codes can be found [here](/3DS-Intro/Error-Codes)
+This is the detailed reason code that is returned, anything other that a “100” is an unfulfilled payment, the widget will handle most of the errors that can come back from the payment providers, but their may be cases where this goes wrong, so please react to the error code, the full list of the error codes can be found [here](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/Error-Codes)
 
 CarDetailsReponse - Object
 
