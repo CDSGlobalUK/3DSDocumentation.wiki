@@ -144,7 +144,7 @@ CDSPaymentWidget.configure({
 Step 3: Monitor for Successfully Configuration
 ----------------------------------------------
 
-See [JWTConfigured Event](https://cds-global.atlassian.net/wiki/spaces/UP/pages/1589608488/3DSecure.js#Events) for the events that you need to Monitor, but using the basic example below means that you know that the Config has been setup correctly and you now have a Token that can be used for further calls.
+See [JWTConfigured Event](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/3DSecure.js#Events) for the events that you need to Monitor, but using the basic example below means that you know that the Config has been setup correctly and you now have a Token that can be used for further calls.
 
 
 ```
