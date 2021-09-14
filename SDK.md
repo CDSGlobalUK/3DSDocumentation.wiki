@@ -52,9 +52,9 @@ public class WebOrderResponse
 ## Included Enums
 
 - public enum UserFlags
-- public enum [OrderType](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/enums/OrderType)
-- public enum [PaymentMethods](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/enums/paymentmethods)
+- public enum [OrderType](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/OrderType)
+- public enum [PaymentMethods](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/paymentmethods)
 - public enum ResponseMessage
-- public enum [WebProductType](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/enums/WebProductType)
+- public enum [WebProductType](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/WebProductType)
 
 
