@@ -27,7 +27,7 @@ The below URLs can be used to transact with 3DSecure against different environme
 # Events
 
 
-Due to the nature of Javscript running in single threaded mode, the CDSpaymentWidget utilises events that you can monitor for when certain actions on the payment widget are complete.
+Due to the nature of Javascript running in single threaded mode, the CDSpaymentWidget utilises events that you can monitor for when certain actions on the payment widget are complete.
 
 Not all of the events need to be monitored, but it is advisable that you do so that you can capture errors that are bubbled up from the library.
 
@@ -422,3 +422,7 @@ This is the detailed reason code that is returned, anything other that a â€œ100â
 CarDetailsReponse - Object
 
 This object mainly contains acceptance criteria as well as the the information you will need to store the tokenised card in your systems, or to pass back to the CDS Global systems
+
+## Optional Events
+
+There various optional events that can be hooked into your payment pipeline, see [here](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/events) for all available events
