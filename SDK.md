@@ -31,6 +31,8 @@ CDSGlobal.WebOrderLibrary.WebOrders
 ```csharp
 public class WebOrder
 ```
+Further information for [WebOrder Class](https://cdsglobaluk.github.io/3DSDocumentation/html/AllMembers.T-CDSGlobal.WebOrderLibrary.WebOrders.WebOrder.htm) 
+
 ```csharp
 public class WebOrderItem
 ```
