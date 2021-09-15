@@ -33,7 +33,7 @@ CDSPaymentWidget.on("JWTConfigured", function (event) {
 
 This token can then be used for the Encrypt method and Load methods.
 
-**_The token is only valid for 10 minutes, after which time you will need to re-call Configure._**
+> **_The token is only valid for 20 minutes, after which time you will need to re-call Configure._**
 
 ### JWTConfigureError
 

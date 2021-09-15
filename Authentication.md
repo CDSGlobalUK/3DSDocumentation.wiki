@@ -66,6 +66,8 @@ The interface for this method is as below
 public async static Task<string> GenerateTokenAsync(string publisherCode, string secretKey, string userName, string password, CdsEnviroment environment)
 ```
 
+See [further information](https://cdsglobaluk.github.io/3DSDocumentation/html/M-CDSGlobal.WebOrderLibrary.Helpers.Token.GenerateTokenAsync.htm) for more details on the method
+
 Where:-
 - PublisherCode is the publisher code that relates to the client you are working with, this code will be supplied by CDS Global
 - secretKey is a key that you must supply along with the publisher code, username and password, it only works with the configured combination
