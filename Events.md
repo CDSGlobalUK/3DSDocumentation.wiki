@@ -403,14 +403,14 @@ The first object is a list of errors in the format
 {
 "errors" : [
     {
-        "Id", 9999
-        "isValid": [true/false]
-        "ErrorKeyWord": "errorkeyword"
-        "ErrorMessage": "detailed error message"
-        "ImportRowId": "No used in this implementation"
-        "RowIndex": "No used in this implementation"
-        "ColIndex": "No used in this implementation"
-        "FailureType":  [FilenName = 0, Structure = 1, DataType = 2, RuleSet = 3,   BusinessRules = 4,  Advantage = 5]
+        "Id": 9999,
+        "isValid": "[true/false]",
+        "ErrorKeyWord": "errorkeyword",
+        "ErrorMessage": "detailed error message",
+        "ImportRowId": "No used in this implementation",
+        "RowIndex": "No used in this implementation",
+        "ColIndex": "No used in this implementation",
+        "FailureType":  "[FilenName = 0, Structure = 1, DataType = 2, RuleSet = 3,   BusinessRules = 4,  Advantage = 5]",
         "ColumnDetails": "No used in this implementation"
     }
   ]   
