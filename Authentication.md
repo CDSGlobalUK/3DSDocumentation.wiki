@@ -20,6 +20,8 @@ The WebApi required the same parameters, minus the environment, but you will nee
 |Staging|https://slstaging.cdsglobal.co.uk/3dsecure/api/authentication/get-authentication-token|
 |Production|https://sl.cdsglobal.co.uk/3dsecure/api/authentication/get-authentication-token|
 
+<br />
+
 ```http
 GET /3dsecure/api/Authentication/GenerateToken HTTP/1.1
 Host: slstaging.cdsglobal.co.uk
@@ -32,6 +34,15 @@ Authorization: Basic XXXXXXXXX
 As you can see from the above example this API requires Basic Authentication, these details are your username and password as supplied by CDS Global for the relevant environment
 
 </br>
+
+### Response 
+The response from this method is a string, it will contain the Bearer Token which you can then use when initialising the widget, **remember that this token is only valid for 20 minutes.**
+
+<br />
+
+> NOTE:- If you supply incorrect data you will still receive a bearer token in response from the method, but this token will not authenticate with the widget if used. If you supply invalid credentials you will receive a HTTP 403 error code.
+
+<br />
 
 ### Option 2 - SDK:-
 
@@ -76,6 +87,7 @@ Where:-
 
 > NOTE:- If you supply incorrect data you will still receive a bearer token in response from the method, but this token will not authenticate with the widget if used.
 
+### Response 
 The response from this method is a string, it will contain the Bearer Token which you can then use when initialising the widget, **remember that this token is only valid for 20 minutes.**
 
 
