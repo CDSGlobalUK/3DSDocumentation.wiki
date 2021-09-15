@@ -31,32 +31,37 @@ CDSGlobal.WebOrderLibrary.WebOrders
 ```csharp
 public class WebOrder
 ```
-Further information for [WebOrder Class](https://cdsglobaluk.github.io/3DSDocumentation/html/AllMembers.T-CDSGlobal.WebOrderLibrary.WebOrders.WebOrder.htm) 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Further information for [WebOrder Class](https://cdsglobaluk.github.io/3DSDocumentation/html/AllMembers.T-CDSGlobal.WebOrderLibrary.WebOrders.WebOrder.htm) 
 
 ```csharp
 public class WebOrderItem
 ```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Further information for [WebOrderItem](https://cdsglobaluk.github.io/3DSDocumentation/html/AllMembers.T-CDSGlobal.WebOrderLibrary.WebOrders.WebOrderItem.htm)
 ```csharp
 public class WebCustomer
 ```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Further information for [WebCustomer](https://cdsglobaluk.github.io/3DSDocumentation/html/AllMembers.T-CDSGlobal.WebOrderLibrary.WebOrders.WebCustomer.htm)
 ```csharp
 public class WebOrderSKU
 ```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Further information for [WebOrderSKU](https://cdsglobaluk.github.io/3DSDocumentation/html/AllMembers.T-CDSGlobal.WebOrderLibrary.WebOrders.WebOrderSKU.htm)
 ```csharp
 public class WebPayment
 ```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Further information for [WebPayment](https://cdsglobaluk.github.io/3DSDocumentation/html/AllMembers.T-CDSGlobal.WebOrderLibrary.Responses.WebOrderResponse.htm)
 ```csharp
 public class WebOrderResponse
 ```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Further information for [WebOrderResponse](https://cdsglobaluk.github.io/3DSDocumentation/html/AllMembers.T-CDSGlobal.WebOrderLibrary.WebOrders.WebOrderSKU.htm)
 
 
 
 ## Included Enums
 
-- public enum UserFlags
+- public enum [UserFlags](https://cdsglobaluk.github.io/3DSDocumentation/html/T-CDSGlobal.WebOrderLibrary.WebOrders.Enums.UserFlags.htm)
 - public enum [OrderType](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/OrderType)
 - public enum [PaymentMethods](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/paymentmethods)
-- public enum ResponseMessage
+- public enum [ResponseMessage](https://cdsglobaluk.github.io/3DSDocumentation/html/T-CDSGlobal.WebOrderLibrary.WebOrders.Enums.ResponseMessage.htm)
 - public enum [WebProductType](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/WebProductType)
 
 
