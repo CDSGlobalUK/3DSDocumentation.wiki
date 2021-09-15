@@ -18,3 +18,7 @@ Which can be configured in the [Configuration](https://github.com/CDSGlobalUK/3D
 Bare in mind that once you do this, the capture of payment details that use to be bound to the default button will no longer fire, and hence you will need to call methods with in the Javascript Library yourself to initialise the payment journey.
 
 This can be achieved by calling `MethodNameHere` from within your own event handler.
+
+# MORE TO FOLLOW
+
+here
