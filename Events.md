@@ -393,7 +393,7 @@ You can monitor for the result of the validate method in this event
 ```javascript
     CDSPaymentWidget..on("payloadValidated", function (event) {}
 ```     
-### Response
+#### Response
 
 You will receive a JSON response with 3 objects attached
 
