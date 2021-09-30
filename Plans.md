@@ -17,7 +17,7 @@ Plans that you have access too can also be queried through our WebApi so that yo
 There are two ways to construct the payload that needs to be sent to the widget, one being part of the javascript library, the other by using CDS Globals SDK, below you will find before methods of payload construction
 
 
-- [Javascript](#Payload Construction (Javascript))
+- [Javascript](#asd)
 - SDK
   
 #### Payload Construction (Javascript)
