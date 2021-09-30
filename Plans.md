@@ -341,5 +341,16 @@ CDSPaymentWidget.on("PayloadValidated", function (event) {
         }
   });
 ```
- 
+
+Payment Widget Completion
+--------------------------------------------------
+
+ Setup this event in your code to capture the result of the payment widget, we will handle the errors that relate to any card failures
+
+You will be able to interigate the event.detail object to see the orginal order with a success or failure plus the various customer and subscription reference numbers
+
+ ```javascript
+CDSPaymentWidget.on("PaymentComplete", function (event) {
+    $('#result').val(JSON.stringify(event.detail));
+ ```
  > See [Event Reference](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/3DSecure.js#events) for more details on events.
