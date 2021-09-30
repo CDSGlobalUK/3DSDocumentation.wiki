@@ -41,16 +41,48 @@ PublisherCode: PUBC
 Authorization: Basic XXXXXXXXXXXXXXXX
 ```
 
+```Javascript
+var settings = {
+  "url": "https://appstesting.cdsglobal.co.uk/infinity/webapi/api/authentication/GetToken",
+  "method": "GET",
+  "timeout": 0,
+  "headers": {
+    "PublisherCode": "PUBC",
+    "Authorization": "Basic XXXXXXXXXXXXXXXX"
+  },
+};
+
+$.ajax(settings).done(function (response) {
+  console.log(response);
+});
+```
+
 ### Get the Plans
 Now that you have the Bearer Token you are able to call the plans API using a HTTP GET
 
 > Note that the Api accepts a parameter of showExpired, this is optional and will default to false, if you supply a true in this parameter you will receive back all plans even if those plans have expired on the CDS Globals systems.
 
+#### HTTP
 ```HTTP
 GET /infinity/webapi/api/plans/Plans?showExpired=false HTTP/1.1
 Host: https://appstesting.cdsglobal.co.uk
 PublisherCode: PUBC
 Authorization: Bearer XXXXXXXXXXXXXXXX
 ```
+#### Javascript (JQuery)
+```Javascript
+var settings = {
+  "url": "https://appstesting.cdsglobal.co.uk/infinity/webapi/api/plans/plans?showExpired=false",
+  "method": "GET",
+  "timeout": 0,
+  "headers": {
+    "PublisherCode": "PUBC",
+    "Authorization": "Bearer XXXXXXXXXXXXXXXX"
+  },
+};
 
+$.ajax(settings).done(function (response) {
+  console.log(response);
+});
+```
 ### Response
