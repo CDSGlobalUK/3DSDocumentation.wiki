@@ -8,14 +8,14 @@ The WebApi has to be Authenticated by Bearer Token, all communications to the AP
 
 > NOTE : the token will expire after 20 minutes, so if your customer or journey takes longer than this, you will need to get a new bearer token and re-configure the widget.
 
-
+> Note : That there will be different credentials for each environment that you use.
 ### Environment
 
 |Environment|Endpoint|
 |--- |--- |
-|Testing|https://appstesting.cdsglobal.co.uk/infinity/webapi/api/authentication/get-authentication-token|
-|Staging|https://slstaging.cdsglobal.co.uk/3dsecure/api/authentication/get-authentication-token|
-|Production|https://sl.cdsglobal.co.uk/3dsecure/api/authentication/get-authentication-token|
+|Testing|https://appstesting.cdsglobal.co.uk/infinity/webapi/api/authentication/GetToken|
+|Staging|https://appstaging.cdsglobal.co.uk/infinity/webapi/api/authentication/GetToken|
+|Production|https://apps.cdsglobal.co.uk/infinity/webapi/api/authentication/GetToken|
 
 <br />
 
