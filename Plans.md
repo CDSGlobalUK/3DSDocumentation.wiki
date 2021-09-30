@@ -153,7 +153,7 @@ This schema can be used for both the Billing and Shipping addresses
 
 #### Example Payload
 
-- planId: This is the plan that is assiocated with the price, currency and offers, you are able to see the available plans to you be using this Api.
+- planId: This is the plan that is assiocated with the price, currency and offers, you are able to see the available plans to you be using this [WebApi](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/plans-api).
 - Order: The main payload, this is where you put your billing and shipping objects
 - Quantity: The number of items to be ordered
 - PublisherCode: This is the publisher you are working with, the codes will be supplied by CDS Global
