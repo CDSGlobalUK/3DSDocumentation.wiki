@@ -17,7 +17,17 @@ The WebApi has to be Authenticated by Bearer Token, all communications to the AP
 |Staging|https://appstaging.cdsglobal.co.uk/infinity/webapi/api/authentication/GetToken|
 |Production|https://apps.cdsglobal.co.uk/infinity/webapi/api/authentication/GetToken|
 
-<br />
+
+
+### Swagger Docs
+
+Find below links to swagger documentation, which will have more detail on the schemas and Api Calls, for this particular example you would need to expand the Plans section.
+
+|Environment|Swagger Url|
+|--- |--- |
+|Testing|https://appstesting.cdsglobal.co.uk/infinity/webapi/swagger|
+|Staging|https://appstaging.cdsglobal.co.uk/infinity/webapi/swagger|
+|Production|https://apps.cdsglobal.co.uk/infinity/webapi/swagger|
 
 ### Getting The Bearer Token
 In the first instance you will need to call the authentication/GetToken Method using basic Authentication.
