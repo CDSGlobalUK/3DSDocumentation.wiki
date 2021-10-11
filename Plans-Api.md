@@ -86,3 +86,25 @@ $.ajax(settings).done(function (response) {
 });
 ```
 ### Response
+
+[Payment Methods Enum](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/PaymentMethods)
+
+```json
+[
+    {
+        "id": 114,
+        "promotionCode": "TESTPROMO",
+        "publisherId": 0,
+        "choiceCode": "4300CC",
+        "itemCode": "EMP",
+        "price": 43.00,
+        "currency": "GBP",
+        "countryCode": "GBR",
+        "zoneCode": "UK",
+        "isProduct": false,
+        "numberOfIssues": 13,
+        "paymentMethods": "CCCT",
+        "description": "MAG CC for £43"
+    }
+]
+```
