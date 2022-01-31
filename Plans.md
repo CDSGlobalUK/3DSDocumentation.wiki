@@ -165,6 +165,7 @@ var datatoLoad = JSON.stringify({
         quantity: 1,
         "publisherCode" : "TABL",
         "billingCustomer": {
+            "billingCurrency",
             "title": "Mr",
             "surname": "Smith",
             "referenceNumber": null,
