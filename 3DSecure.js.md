@@ -158,7 +158,7 @@ An Example response can be found below
 ```json
 {
   "decision": "ACCEPT",
-  "publisherCode": "TABL",
+  "publisherCode": "PUBC",
   "returnUrl": null,
   "data": {
     "billingCustomerDataProtection": \[
@@ -181,7 +181,7 @@ An Example response can be found below
     \],
     "QuestionnaireProfileId": "string",
     "QuestionnaireName": "string",
-    "PublisherCode": "TABL",
+    "PublisherCode": "PUBC",
     "Payment": {
       "IsPayPal": false,
       "IsBillMe": true,

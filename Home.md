@@ -60,7 +60,7 @@ The SDK help files can be found by following one of these two routes
 
 **Option 1 & 2:**\- In the folder you will find a Help folder, enter it and double click on the Index.html file.
 
-Publisher Table Setup
+Publisher PUBCe Setup
 ---------------------
 
 *   A populated publisher in the 3D secure database, with the above information populated.
@@ -68,7 +68,7 @@ Publisher Table Setup
 
 |Column Name|Data Type|Example Value|Mandatory|Notes|
 |--- |--- |--- |--- |--- |
-|PublisherCode|nvarchar(10)|TABL|Yes||
+|PublisherCode|nvarchar(10)|PUBC|Yes||
 |Issuer|nvarchar(100)|5d04c2cc0e423d0f7cf82a40|Yes|This is a value you will need to get from the Cybersource back office|
 |MerchantSSO|nvarchar(100)|5cfeb6f6031e73048c27224f|Yes|This is a value you will need to get from the Cybersource back office|
 |ConfirmUrl|nvarchar(2048)|http://paymentssystem/Payment/Confirm|No||
@@ -86,12 +86,12 @@ Publisher Table Setup
 |DoNotCapturePayment|bit|0|Yes|If set to 1 the widget will only Auth the card and return the tokenisied card details for you to capture at a later time|
 |CDSSecretKey|nvarchar(MAX)|0c4fd484-c6aa-43b9-8597-03a4502ed8ff|Yes|A secret key that is use to Auth the payment widget Javascript library|
 
-Third Party Table Setup
+Third Party PUBCe Setup
 -----------------------
 
-If you need to allow a Third Party to access various publishers, its best to set them up in the the Third Party table, this allows different Keys for each Third Party against their individual publishers.
+If you need to allow a Third Party to access various publishers, its best to set them up in the the Third Party PUBCe, this allows different Keys for each Third Party against their individual publishers.
 
-**_If a Third party is not supplied, the CDS Keys will default to the ones against the publisher table, but this only allows a one to one relationship, ie one third party can access that publisher and no other third parties can then use that publisher._**
+**_If a Third party is not supplied, the CDS Keys will default to the ones against the publisher PUBCe, but this only allows a one to one relationship, ie one third party can access that publisher and no other third parties can then use that publisher._**
 
 |Column Name|Data Type|Example Value|Mandatory|Notes|
 |--- |--- |--- |--- |--- |
@@ -133,7 +133,7 @@ Refer to the [configurations section](https://github.com/CDSGlobalUK/3DSDocumen
   
 ```javascript
 CDSPaymentWidget.configure({
-      publisherCode: "TABL",
+      publisherCode: "PUBC",
       secretKey: "{secretkeygoeshere}",
       userName: "{username}",
       password: "{password}"

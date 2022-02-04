@@ -163,7 +163,7 @@ var datatoLoad = JSON.stringify({
     planId: 9,
     Order: {
         quantity: 1,
-        "publisherCode" : "TABL",
+        "publisherCode" : "PUBC",
         "billingCustomer": {
             "billingCurrency": "GBP",
             "title": "Mr",
@@ -261,7 +261,7 @@ Optional Parameters
 ```Javascript
 
 CDSPaymentWidget.configure({
-    publisherCode: "TABL",
+    publisherCode: "PUBC",
     jwtToken: '@Model.jwtToken',
     cancelUrl: "Https://www.google.co.uk",
 

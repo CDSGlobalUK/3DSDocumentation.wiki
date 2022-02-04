@@ -27,7 +27,7 @@
     //under the WebOrder Schema
     //Turns JSON in javascript string
     var datatoLoad = JSON.stringify({
-        PublisherCode: "TABL",
+        PublisherCode: "PUBC",
         Data: {
             billingCustomerDataProtection: [
                 {
@@ -49,7 +49,7 @@
             ],
             questionnaireProfileId: "string",
             questionnaireName: "string",
-            publisherCode: "TABL",
+            publisherCode: "PUBC",
             payment: {
 
                 paymentCurrency: "gbp",
@@ -243,7 +243,7 @@
 
 
         function post3dSecureData() {
-            //Setup up CDS Widget, use TABL for now.
+            //Setup up CDS Widget, use PUBC for now.
             //setup options include - all of which are mandatory
             //publisherCode             :   the code of the publisher you are ordering from
             //userName                  :   the user name of the Infinity WebAPi Account, this is needed if you are pushing the order directly to advantage from the widget, ie fire and forget
@@ -256,7 +256,7 @@
             //                              Card errors will be dealt with by the widget.                                            
             
             CDSPaymentWidget.configure({
-                publisherCode: "TABL",
+                publisherCode: "PUBC",
                 secretKey: "xxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxxx",
                 userName: "xxxxxxxxxxxxx",
                 password: "xxxxxxxxxxxxx",
