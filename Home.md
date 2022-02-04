@@ -75,16 +75,16 @@ Publisher PUBCe Setup
 |JWTKey|nvarchar(MAX)|4750a092-2547-40ad-92c9-2694f9374f08|Yes|This is a value you will need to get from the Cybersource back office|
 |Audience|nvarchar(2048)|http://somesite.com|Yes|Url of the system using the widget|
 |EnableCCA|bit|0|Yes|Currently set to off, but see the below information on what CCA doeshttps://cardinaldocs.atlassian.net/wiki/spaces/CC/pages/196642/Consumer+Authentication|
-|MerchantID|nvarchar(100)|tab_gbp_web|Yes|You will need to get this value from Cybersource, but in most cases its the name of the MID|
+|MerchantID|nvarchar(100)|MID_gbp_web|Yes|You will need to get this value from Cybersource, but in most cases its the name of the MID|
 |Active (currently not used)|bit|1|Yes|Whether the publisher is active in the widget or not|
-|KeyFilename|nvarchar(MAX)|tab_gbp_web.p12|Yes|The name of the p12 file that has been created, this file should be placed in the keys folder of the project.|
+|KeyFilename|nvarchar(MAX)|MID_gbp_web.p12|Yes|The name of the p12 file that has been created, this file should be placed in the keys folder of the project.|
 |Password|nvarchar(MAX)|XXXXXX|Yes|The associated password to the P12 file|
 |SendToProduction|bit|0|Yes|Whether to use production end points or staging|
 |MerchantKeyId|nvarchar(MAX)|7d8b5b1a-1e9c-4b8a-9677-2c8ede4f9332|Yes|Used for Authoring and capturing the credit card details as well as tokenisations, documenation on how to get this can be found Create a Shared Secret Key for HTTP Signature Authentication|
 |MerchantSecretKey|nvarchar(MAX)|yFR7wtrvxuUyf9+YsdOwjBYh7tOU2L7JEhCcZ5ivZQM=|Yes|Used for Authoring and capturing the credit card details as well as tokenisations, documenation on how to get this can be found Here|
 |Use3DSecure|bit|1|Yes|Allows the widget to just Auth and capture, it will not attempt to use 3D secure if set to false|
 |DoNotCapturePayment|bit|0|Yes|If set to 1 the widget will only Auth the card and return the tokenisied card details for you to capture at a later time|
-|CDSSecretKey|nvarchar(MAX)|0c4fd484-c6aa-43b9-8597-03a4502ed8ff|Yes|A secret key that is use to Auth the payment widget Javascript library|
+|CDSSecretKey|nvarchar(MAX)|ClientGUID|Yes|A secret key that is use to Auth the payment widget Javascript library|
 
 Third Party PUBCe Setup
 -----------------------
@@ -95,7 +95,7 @@ If you need to allow a Third Party to access various publishers, its best to set
 
 |Column Name|Data Type|Example Value|Mandatory|Notes|
 |--- |--- |--- |--- |--- |
-|CDSSecretKey|nvarchar(MAX)|0c4fd484-c6aa-43b9-8597-03a4502ed8ff|Yes|A secret key that is use to Auth the payment widget Javascript library|
+|CDSSecretKey|nvarchar(MAX)|ClientGUID|Yes|A secret key that is use to Auth the payment widget Javascript library|
 |Username|nvarchar(MAX)|NUNIT|Yes|This is the username thats needed to access the server side API’s and the webapi, this will be supplied to the Thrid Party, the Key, username and publisher are used to make sure the Third party is only trying to access their allocated publisher|
 |Active (currently not used)|bit|1|Yes|Whether the Third Party is active in the widget or not.  If off, they will not be able to Authenicate with the widget|
 |Audience|nvarchar(2048)|http://somesite.com or Third party name etc|Yes|Used in Signing of the JWT|

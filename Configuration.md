@@ -2,7 +2,7 @@
 <p>Below are the different configuration options that can be used to initialize CDSPaymentWidget through CDSPaymentWidget .configure function.</p><h1 id="Configuration-FullExample">Full Example</h1><p>The below JSON object is an example of using all configuration options possible. This is intended as an example of what each section of configuration should look like and how it should be structured.</p><p>Not intended for production</p><p>The below example is not intended for use, only to demonstrate the configuration structure.<br/></p><div class="code panel pdl" style="border-width: 1px;"><div class="codeContent panelContent pdl">
 <pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: js; gutter: false; theme: Confluence" data-theme="Confluence">  CDSPaymentWidget.configure({
         publisherCode: &quot;PUBC&quot;,
-        secretKey: &quot;0c4fd484-c6aa-43b9-8597-03a4502ed8ff&quot;,
+        secretKey: &quot;ClientGUID&quot;,
         argStyleSheet: &#39;&lt;link rel=&quot;stylesheet&quot; href=&quot;/css/ThirdParty.css&#39;&quot;&gt;,
         pushDirectToAdvantage: true,
         jwtToken: &quot;AuthTokenToGoHere&quot;
