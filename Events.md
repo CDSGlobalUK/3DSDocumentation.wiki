@@ -227,7 +227,7 @@ An Example response can be found below
         "ContactDetails": \[
           {
             "ContactChannel": "Email",
-            "ContactValue": "leesambridge@hotmail.co.uk"
+            "ContactValue": "contactme@email.com"
           }
         \],
         "Country": "United Kingdom",

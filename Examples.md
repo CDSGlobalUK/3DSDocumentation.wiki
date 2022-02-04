@@ -76,7 +76,7 @@
                     contactDetails: [
                         {
                             contactChannel: "Email",
-                            contactValue: "leesambridge@hotmail.co.uk"
+                            contactValue: "contactme@email.com"
                         }
                     ],
                     country: "United Kingdom",
