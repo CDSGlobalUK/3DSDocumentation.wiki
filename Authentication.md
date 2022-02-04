@@ -25,7 +25,7 @@ The WebApi required the same parameters, minus the environment, but you will nee
 ```http
 GET /3dsecure/api/Authentication/GenerateToken HTTP/1.1
 Host: slstaging.cdsglobal.co.uk
-Username: CDSCheckout.STG.API
+Username: xxxUserNamexxx
 SecretKey: 9d0dc3a5-e976-49f2-9e00-c0f3c93b8a06
 PublisherCode: PUBCODE
 Authorization: Basic XXXXXXXXX
