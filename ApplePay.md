@@ -36,7 +36,7 @@ Follow the same setup rules you would have followed for [plans](https://github.c
 
 In the widget Config set this properties
 
-```JSON
+```javascript
  digitalWalletStandalone: true,
  pushDirectToAdvantage: true
 
@@ -45,7 +45,7 @@ In the widget Config set this properties
  By default the widget will be injected into a HTML called DigitalWalletContainer, if you do not want it to inject into that Id, you can set on yourself such as below
 
 
-```JSON
+```javascript
  digitalWalletStandalone: true,
  pushDirectToAdvantage: true
  digitalWalletContainer: 'testdiv'
