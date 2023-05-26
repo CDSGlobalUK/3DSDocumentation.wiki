@@ -56,7 +56,7 @@ In the widget Config set this properties
  ```JAVASCRIPT
   var datatoLoad = JSON.stringify({
         planId: 3228,  //Plan Id for the offer you are purchasing
-        "externalProductId": "", //only needed for external integrations, such as Zephr
+        "externalProductId": "", //only needed for external integrations
         currency: "GBP", // The currency of the item you want to purchase
         countryCode: "GBR",// the Country code, could be taken from the browser local
         quantity: 1 // number of items purchasing
