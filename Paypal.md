@@ -3,7 +3,7 @@
 ## Summary
 If you are using [plans](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/plans), you need to speak to your client manager to turn on PayPal Support.
 
-Once PayPal has been configured you will be able to offer PayPal to your customers.
+Once PayPal has been configured you will be able to offer PayPal to your customers. 
 
 ## PayPal Rules
 
@@ -13,7 +13,7 @@ If you want to use PayPal express, ie offer PayPal anywhere in your journey and 
 
 By default PayPal do NOT send the customers billing details back to to the merchant, they will only send the shipping details.
 
-To switch on PayPal sending back billing details (which would be needed for express mode) you will need to contact PayPal directly and ask them too turn on the sending of billing details back to the merchant.  They will ask for justification in turning on this feature from their end.
+To switch on PayPal sending back billing details (which would be needed for express mode) you will need to contact PayPal directly and ask them to turn on the sending of billing details back to the merchant.  They will ask for justification in turning on this feature from their end.
 
 Once you have confirmed PayPal have turned this feature on you will be able to use PayPal Express checkout anywhere in your journey.
 
