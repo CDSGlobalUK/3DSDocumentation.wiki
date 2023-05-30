@@ -206,7 +206,7 @@ var datatoLoad = JSON.stringify({
             "dateOfBirth": "0001-01-01T00:00:00",
             "customerAddress": {
                 "psCode": null,
-                "postCode": "nw5 3dh",
+                "postCode": "XX1 1XX",
                 "organisation": null,
                 "jobTitle": null,
                 "department": null,
@@ -219,7 +219,7 @@ var datatoLoad = JSON.stringify({
                 "addressCode": "01",
                 "address3": "",
                 "address2": "",
-                "address1": "52 alma street",
+                "address1": "xx the street",
                 "contactDetails": [
                     {
                         "contactChannel": "Email",

@@ -27,7 +27,7 @@ You do not need to do anything other than configure PayPal and get it turned on,
 
 In standalone mode, you are able to place PayPal (and in fact any digital wallet), anywhere in your journey.
 
-This is possible due Billing and Shipping details not being needed for an PayPal order.  PayPal will send us the customer details and we are able to create the order directly from what PayPal sends us.
+This is possible due Billing and Shipping details not being needed for a PayPal order.  PayPal will send us the customer details and we are able to create the order directly from what PayPal sends us.
 
 This allows great flexibility in where you place the widget, as you can then do it pre-any information gathering and directly on your offer, greatly streamlining any journey.
 
