@@ -30,3 +30,38 @@ In standalone mode, you are able to place PayPal (and in fact any digital wallet
 This is possible due Billing and Shipping details not being needed for an PayPal order.  PayPal will send us the customer details and we are able to create the order directly from what PayPal sends us.
 
 This allows great flexibility in where you place the widget, as you can then do it pre-any information gathering and directly on your offer, greatly streamlining any journey.
+
+### Widget Config Standalone Digital Wallet
+
+Follow the same setup rules you would have followed for [plans](https://github.com/CDSGlobalUK/3DSDocumentation/wiki/plans), but where you would have sent a larger data payload a lot simpler version is needed.
+
+In the widget Config set this properties
+
+```javascript
+ digitalWalletStandalone: true,
+ pushDirectToAdvantage: true
+
+ ```
+
+ By default the widget will be injected into a HTML called DigitalWalletContainer, if you do not want it to inject into that Id, you can set on yourself such as below
+
+
+```javascript
+ digitalWalletStandalone: true,
+ pushDirectToAdvantage: true
+ digitalWalletContainer: 'testdiv'
+ ```
+
+ Next for the data payload, you can use this syntax on a plan Id
+
+ ```JAVASCRIPT
+  var datatoLoad = JSON.stringify({
+        planId: 3228,  //Plan Id for the offer you are purchasing
+        "externalProductId": "", //only needed for external integrations
+        currency: "GBP", // The currency of the item you want to purchase
+        countryCode: "GBR",// the Country code, could be taken from the browser local
+        quantity: 1 // number of items purchasing
+    });
+ ```   
+
+That is all that is needed to load the widget in standalone mode, again with the rules above applying.
