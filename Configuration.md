@@ -1,11 +1,5 @@
 ## Root Level Configuration
 
-
-
-
-|`payLoad`|`Stringified Json`||Empty String|
-|`logLevel`|`string`||Empty String|Logging Level <br/> * Error * Warning * Information * Debug * Verbose|
-
 <table style="width:100%">
 <thead>
 <tr>
