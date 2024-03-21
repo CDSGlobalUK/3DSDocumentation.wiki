@@ -246,7 +246,7 @@ The event to monitor is PaymentComplete, more in depth documentation can be foun
 
   
 ```javascript
-CDSPaymentWidget.on("PayloadValidated", function (event) {
+CDSPaymentWidget.on("PaymentComplete", function (event) {
       var returneddata = event.detail;
   });
 ```
